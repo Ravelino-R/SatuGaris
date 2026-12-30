@@ -1,7 +1,7 @@
 // Teks antarmuka. `mainan[id]` berisi nama tombol dan kalimat status dari nilai() mainannya.
 export const teks = {
   id: {
-    judulHalaman: 'Ravelino Radissey, software engineer',
+    judulHalaman: 'Ravelino Radissey',
     deskripsi: 'Portofolio Ravelino Radissey: satu garis yang berubah menjadi mainan di tiap proyek.',
     lewati: 'Langsung ke isi',
     menu: 'Menu utama', karya: 'Karya', tentang: 'Tentang', kontak: 'Kontak',
@@ -28,7 +28,7 @@ export const teks = {
     },
   },
   en: {
-    judulHalaman: 'Ravelino Radissey, software engineer',
+    judulHalaman: 'Ravelino Radissey',
     deskripsi: 'The portfolio of Ravelino Radissey: one line that turns into a small toy for every project.',
     lewati: 'Skip to content',
     menu: 'Main menu', karya: 'Work', tentang: 'About', kontak: 'Contact',
