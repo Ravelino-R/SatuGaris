@@ -87,8 +87,8 @@ noscript { display: block; padding: var(--tepi); }
 .mainkan p { min-height: 1.6em; color: var(--tinta-redup); font-variant-numeric: tabular-nums; }
 .gambar { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0.6rem; width: 100%; }
 .gambar button { border-radius: 0.5rem; overflow: hidden; aspect-ratio: 4 / 3; background: var(--ungu-muda); }
-.gambar img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.gambar button:hover img { transform: scale(1.06); }
+.gambar img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.gambar button:hover { outline: 2px solid var(--garis); outline-offset: 2px; }
 details { width: 100%; }
 summary { cursor: pointer; font-weight: 600; padding-block: 0.6rem; }
 summary::marker { color: var(--garis); }
